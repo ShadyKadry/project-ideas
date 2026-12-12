@@ -4,7 +4,7 @@ Status: `idea` · `picked` · `building` · `shipped` · `parked` · `rejected`
 Effort: S = an evening · M = a weekend · L = a week
 
 ## Active
-**shift-rhythm v1.1–v1.4** is ready for review: [PR #1](https://github.com/ShadyKadry/shift-rhythm/pull/1). It adds the sleep check-in and suggestions, calendar roster import, metronome + repertoire, easing before early shifts, device sync via a secret gist with optional passphrase encryption, unwind time per shift type, a read-only TV link, a shareable free-times message, guided stretching, and a monthly hours summary. Merging it deploys it.
+**shift-rhythm v1.1–v1.5** is ready for review: [PR #1](https://github.com/ShadyKadry/shift-rhythm/pull/1). It adds the sleep check-in and suggestions, calendar roster import, metronome + repertoire, easing before early shifts, device sync via a secret gist with optional passphrase encryption, unwind time per shift type, a read-only TV link, a shareable free-times message, guided stretching, a monthly hours summary, and a copy-ready chatbot question about your sleep. Merging it deploys it.
 Ideas 1–6 from round 1 were merged into this one app, because all of them depend on the same shift roster.
 
 | # | Original idea | Became | Status |
@@ -27,7 +27,7 @@ Ideas 1–6 from round 1 were merged into this one app, because all of them depe
 
 
 ### Round 2 (2026-12-12), ranked
-Ranked by how much they'd actually change your week. **Built tonight:** #1–3 were small and clearly useful, so they're in v1.3. #4 and #5 followed in v1.4. #6 onward wait for real use: each only makes sense once you've lived with the app for a few weeks.
+Ranked by how much they'd actually change your week. **Built tonight:** #1–3 were small and clearly useful, so they're in v1.3. #4 and #5 followed in v1.4. #6–9 were built on request on 2026-12-12: #6–8 as their own apps, #9 as a free, no-API feature in shift-rhythm v1.5.
 
 | # | Name | Pitch | Category | Effort | Status | Honest take |
 |---|------|-------|----------|--------|--------|-------------|
@@ -36,17 +36,20 @@ Ranked by how much they'd actually change your week. **Built tonight:** #1–3 w
 | 3 | hours this month | Night/Sunday/holiday hours to check the payslip | finance | S | in review (v1.3) | Only *scheduled* hours; real value depends on your contract's surcharge rules |
 | 4 | per-shift sleep rules | Different unwind time per shift type | health | M | in review (v1.4) | Worth it once suggestions show one shift type is consistently different. Wait for 3–4 weeks of check-ins |
 | 5 | encrypted sync | Passphrase-encrypt the gist (Web Crypto) | security | S–M | in review (v1.4) | Do this **before** you put friends' names in a synced gist. The gist link alone is enough to read it today |
-| 6 | reading log | Books, pages, a yearly count; feeds the Reading habit | learning | S | idea | Only if the habit's page count isn't enough. Rejected as a standalone app in round 1 |
-| 7 | GCP study tracker | Exam date, topics, spaced reviews on days off | learning | M | idea | Only if you're actually booking a certification. Otherwise Google's own skill paths do it better |
-| 8 | Fire TV app wrapper | Install the TV view as a real Fire TV app | convenience | M | idea | **Gimmick for now:** the browser bookmark of the TV link does 95% of it |
-| 9 | AI sleep coach | Ask an LLM about your sleep log | health | M | rejected | Needs a paid API and sends health data out. The rule-based suggestions are more predictable |
+| 6 | reading log | Books, pages, a yearly count; feeds the Reading habit | learning | S | shipped | [reading-log](https://github.com/ShadyKadry/reading-log): log the page you're on; streak, finish estimate, yearly goal. Separate from the Reading habit, which still covers the daily minimum |
+| 7 | GCP study tracker | Exam date, topics, spaced reviews on days off | learning | M | shipped | [cloud-study](https://github.com/ShadyKadry/cloud-study): ACE topics, spaced reviews moved to days off using Shift Rhythm's roster, practice scores. Most useful once you book a date |
+| 8 | Fire TV app wrapper | Install the TV view as a real Fire TV app | convenience | M | shipped | [fire-tv-rhythm](https://github.com/ShadyKadry/fire-tv-rhythm): sideloaded WebView app. Still mostly a convenience over the browser bookmark |
+| 9 | AI sleep coach | Ask an LLM about your sleep log | health | M | in review (v1.5) | Built without an API: copies a question with your sleep stats to paste into any chatbot. Nothing sent by the app, no names |
 
 ## Shipped
 - **shift-rhythm** (2026-12-12): [live app](https://shadykadry.github.io/shift-rhythm/) · [repo](https://github.com/ShadyKadry/shift-rhythm). Ideas 1–6 merged into one app, because they all depend on the same shift roster.
+- **reading-log** (2026-12-12): [live app](https://shadykadry.github.io/reading-log/) · [repo](https://github.com/ShadyKadry/reading-log). Round-2 idea #6.
+- **cloud-study** (2026-12-12): [live app](https://shadykadry.github.io/cloud-study/) · [repo](https://github.com/ShadyKadry/cloud-study). Round-2 idea #7. Reads the roster from shift-rhythm (same site, read-only).
+- **fire-tv-rhythm** (2026-12-12): [repo](https://github.com/ShadyKadry/fire-tv-rhythm), APK in its releases. Round-2 idea #8.
 
 ## Rejected / parked (and why)
 | Name | Why |
 |------|-----|
 | Spanish practice app | Duolingo already covers it; nothing to add |
 | GCP flashcards | Anki (free) does spaced repetition better |
-| Standalone reading tracker | StoryGraph/Goodreads cover tracking. The real problem was consistency, which the Habits screen handles |
+| Standalone reading tracker (round 1) | Rejected in round 1 in favour of the Habits screen; built later on request as reading-log (round 2, #6) |
