@@ -4,15 +4,15 @@ Status: `idea` · `picked` · `building` · `shipped` · `parked` · `rejected`
 Effort: S = an evening · M = a weekend · L = a week
 
 ## Active
-**shift-rhythm**: built and tested locally (2026-12-12). Waiting to be pushed to GitHub and deployed.
+_None. Next round of ideas is in the backlog below._
 Ideas 1–6 from round 1 were merged into this one app, because all of them depend on the same shift roster.
 
 | # | Original idea | Became | Status |
 |---|---------------|--------|--------|
-| 1 | shift-rhythm: sleep plan from the roster | Today + Roster screens | building |
-| 2 | shift-habits: targets per shift type | Habits screen | building |
-| 3 | friend-radar: who's overdue + free windows | People screen | building |
-| 4 | goal-compass: goals + weekly review | Goals screen | building |
+| 1 | shift-rhythm: sleep plan from the roster | Today + Roster screens | shipped |
+| 2 | shift-habits: targets per shift type | Habits screen | shipped |
+| 3 | friend-radar: who's overdue + free windows | People screen | shipped |
+| 4 | goal-compass: goals + weekly review | Goals screen | shipped |
 | 5 | fret-log: guitar practice | Default "Guitar" habit; repertoire + metronome on the roadmap | partial |
 | 6 | firestick-board: TV dashboard | TV view (`#/tv`); needs device sync to be truly useful | partial |
 
@@ -25,7 +25,7 @@ Ideas 1–6 from round 1 were merged into this one app, because all of them depe
 | fret-log full | Song repertoire, practice notes, metronome | learning / fun | S | idea | Only if the Guitar habit sticks |
 
 ## Shipped
-_None yet._
+- **shift-rhythm** (2026-12-12): [live app](https://shadykadry.github.io/shift-rhythm/) · [repo](https://github.com/ShadyKadry/shift-rhythm). Ideas 1–6 merged into one app, because they all depend on the same shift roster.
 
 ## Rejected / parked (and why)
 | Name | Why |
