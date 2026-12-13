@@ -9,7 +9,7 @@ Ideas 1–6 from round 1 were merged into this one app, because all of them depe
 
 ### Waiting on you
 Everything else is done. These need you (about 20 minutes in total):
-- [ ] Merge [PR #2](https://github.com/ShadyKadry/shift-rhythm/pull/2) (v1.6: paste the roster spreadsheet, your shift codes, commute per shift), then open the roster link on your phone once.
+- [ ] v1.6 is live: open the roster link (in chat, 2026-12-13) on your phone once and tap Import.
 - [ ] Ts (Springer) days: at the office or from home? Set its commute in Settings → Shift types if it’s home (0 min).
 - [ ] Sync (optional): create a GitHub token with only the *gist* permission, paste it in Settings → Sync, and set a passphrase. Then try it on a second device. It hasn't been tested against real GitHub yet.
 - [ ] Fire TV (optional): sideload the app via Downloader, following the [fire-tv-rhythm README](https://github.com/ShadyKadry/fire-tv-rhythm#install-on-a-fire-tv). Untested on a real device, so tell me if anything is off.
