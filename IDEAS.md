@@ -12,7 +12,7 @@ Everything else is done. These need you (about 20 minutes in total):
 - [ ] v1.6 is live: open the roster link (in chat, 2026-12-13) on your phone once and tap Import.
 - [ ] Sync (optional): create a GitHub token with only the *gist* permission, paste it in Settings → Sync, and set a passphrase. Then try it on a second device. It hasn't been tested against real GitHub yet.
 - [ ] Fire TV (optional): sideload the app via Downloader, following the [fire-tv-rhythm README](https://github.com/ShadyKadry/fire-tv-rhythm#install-on-a-fire-tv). Untested on a real device, so tell me if anything is off.
-- [ ] Cloud Study: set the exam date once you book it.
+- [ ] Exam Study: pick ITIL 5 under Settings → Studying for, and set the exam date once it’s booked.
 
 | # | Original idea | Became | Status |
 |---|---------------|--------|--------|
@@ -53,7 +53,7 @@ Ranked by how much they'd actually change your week. **Built tonight:** #1–3 w
 ## Shipped
 - **shift-rhythm** (2026-12-12): [live app](https://shadykadry.github.io/shift-rhythm/) · [repo](https://github.com/ShadyKadry/shift-rhythm). Ideas 1–6 merged into one app, because they all depend on the same shift roster.
 - **reading-log** (2026-12-12): [live app](https://shadykadry.github.io/reading-log/) · [repo](https://github.com/ShadyKadry/reading-log). Round-2 idea #6.
-- **cloud-study** (2026-12-12): [live app](https://shadykadry.github.io/cloud-study/) · [repo](https://github.com/ShadyKadry/cloud-study). Round-2 idea #7. Reads the roster from shift-rhythm (same site, read-only).
+- **cloud-study**, now **Exam Study** (2026-12-12, v1.1 2026-12-13): [live app](https://shadykadry.github.io/cloud-study/) · [repo](https://github.com/ShadyKadry/cloud-study). Round-2 idea #7. Reads the roster from shift-rhythm (same site, read-only). v1.1 adds ITIL Foundation (Version 5) from the official syllabus and switching between exams.
 - **fire-tv-rhythm** (2026-12-12): [repo](https://github.com/ShadyKadry/fire-tv-rhythm), APK in its releases. Round-2 idea #8.
 
 ## Rejected / parked (and why)
