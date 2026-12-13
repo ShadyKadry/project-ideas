@@ -4,11 +4,14 @@ Status: `idea` · `picked` · `building` · `shipped` · `parked` · `rejected`
 Effort: S = an evening · M = a weekend · L = a week
 
 ## Where things stand (2026-12-13)
+- **[Home](https://shadykadry.github.io/)** (new, v1.0) is the front door: today’s shift, alarm and leave time, to-dos, habits, study, reading and people on one page, plus a to-do list that knows your roster. One icon on the phone.
 - **shift-rhythm v1.8.1** is live with your real roster: F/S/Na, T and Ts (home office), LT/NL, U and a 45-minute commute. It syncs between devices through a secret, passphrase-encrypted gist, and your shifts appear in Google Calendar in Berlin time.
-- **Exam Study v1.1** covers ITIL Foundation (Version 5) and the Google Cloud ACE.
-- **Home server** downloads the synced data every day and keeps it in the nightly versioned backup on the 3.6 TB disk. We decided backups are enough: no server-side sync.
+- **Exam Study v1.2** covers ITIL Foundation (Version 5) and the Google Cloud ACE, now with 88 ITIL key-term flashcards.
+- **Sync is central:** Exam Study, Reading Log and Home sync through Shift Rhythm’s encrypted gist, each in its own file. Nothing to set up per app.
+- **Home server** downloads every app’s synced file every day and keeps it in the nightly versioned backup on the 3.6 TB disk. We decided backups are enough: no server-side sync.
 
 ### Waiting on you
+- [ ] Phone: open [shadykadry.github.io](https://shadykadry.github.io/) in Chrome → menu → Install. Everything shows up at once, because it shares Chrome’s storage with Shift Rhythm.
 - [ ] Laptop: in the Firefox tab, click Import, then OK. In Windows Settings, click "Set default" for Firefox.
 - [ ] Exam Study: Settings → Studying for → ITIL 5 Foundation, then set the exam date once it's booked.
 - [ ] Fire TV (optional): sideload the app via Downloader, following the [fire-tv-rhythm README](https://github.com/ShadyKadry/fire-tv-rhythm#install-on-a-fire-tv).
@@ -18,15 +21,15 @@ Each idea is a GitHub issue with the details and a "done when". Ranked by what y
 
 | # | Idea | Where | Effort | Honest take |
 |---|------|-------|--------|-------------|
-| 1 | Exam Study sync + home-server backup | [cloud-study#2](https://github.com/ShadyKadry/cloud-study/issues/2) | M | Do this first: your ITIL progress currently lives only on your phone |
-| 2 | ITIL 5 key-terms flashcards | [cloud-study#3](https://github.com/ShadyKadry/cloud-study/issues/3) | S–M | Key terms are 30% of the exam and pure recall. Best value per hour for the exam |
+| 1 | ~~Exam Study sync + home-server backup~~ **shipped v1.2** | [cloud-study#2](https://github.com/ShadyKadry/cloud-study/issues/2) | M | Done: syncs through Shift Rhythm’s gist, backed up nightly |
+| 2 | ~~ITIL 5 key-terms flashcards~~ **shipped v1.2** | [cloud-study#3](https://github.com/ShadyKadry/cloud-study/issues/3) | S–M | Done: 88 cards, Leitner boxes on days off, add your own |
 | 3 | Work ledger: actual hours, overtime, Springer call-ins | [shift-rhythm#7](https://github.com/ShadyKadry/shift-rhythm/issues/7) | M | The most useful work feature: nothing tracks overtime or call-ins today, and it makes the payslip check use real hours |
-| 4 | One home page for all apps | [project-ideas#1](https://github.com/ShadyKadry/project-ideas/issues/1) | M | The cheap way to get an all-in-one: one icon, everything from today on one screen. Needs a new public repo, ShadyKadry.github.io |
+| 4 | ~~One home page for all apps~~ **shipped as [Home](https://shadykadry.github.io/) v1.0**, with to-dos (your request) | [project-ideas#1](https://github.com/ShadyKadry/project-ideas/issues/1) | M | Done: repo [shadykadry.github.io](https://github.com/ShadyKadry/shadykadry.github.io) |
 | 5 | Caffeine cut-off + light tips | [shift-rhythm#9](https://github.com/ShadyKadry/shift-rhythm/issues/9) | S | Small, and targets your main pain point (falling asleep) |
 | 6 | Mock exam with your own questions | [cloud-study#4](https://github.com/ShadyKadry/cloud-study/issues/4) | M | Worth it closer to the exam date. No official questions (copyright) |
 | 7 | Samsung Health sleep import | [shift-rhythm#8](https://github.com/ShadyKadry/shift-rhythm/issues/8) | M | Removes the manual check-in, but it's a file import, not live. Only worth it if you skip check-ins |
 | 8 | Leave balance | [shift-rhythm#10](https://github.com/ShadyKadry/shift-rhythm/issues/10) | S | Your 2027 leave is already planned in the roster, so this is mainly a check |
-| 9 | Reading log sync + backup | [reading-log#1](https://github.com/ShadyKadry/reading-log/issues/1) | S | Nearly free once #1 exists |
+| 9 | ~~Reading log sync + backup~~ **shipped v1.1** | [reading-log#1](https://github.com/ShadyKadry/reading-log/issues/1) | S | Done |
 | 10 | Add books by ISBN | [reading-log#2](https://github.com/ShadyKadry/reading-log/issues/2) | S | Saves typing, nothing more |
 | 11 | Daylio mood vs. shifts | [project-ideas#2](https://github.com/ShadyKadry/project-ideas/issues/2) | S–M | Only meaningful after months of Daylio data |
 | 12 | Shift handover notes | [project-ideas#3](https://github.com/ShadyKadry/project-ideas/issues/3) | S | Check your employer's rules first: work details don't belong in a personal app. Lowest priority |
@@ -75,6 +78,7 @@ Ranked by how much they'd actually change your week. **Built tonight:** #1–3 w
 
 ## Shipped
 - **shift-rhythm** (2026-12-12): [live app](https://shadykadry.github.io/shift-rhythm/) · [repo](https://github.com/ShadyKadry/shift-rhythm). Ideas 1–6 merged into one app, because they all depend on the same shift roster.
+- **Home** (2026-12-13): [live](https://shadykadry.github.io/) · [repo](https://github.com/ShadyKadry/shadykadry.github.io). Round-3 idea #4 plus to-dos: one page for today across the apps.
 - **reading-log** (2026-12-12): [live app](https://shadykadry.github.io/reading-log/) · [repo](https://github.com/ShadyKadry/reading-log). Round-2 idea #6.
 - **cloud-study**, now **Exam Study** (2026-12-12, v1.1 2026-12-13): [live app](https://shadykadry.github.io/cloud-study/) · [repo](https://github.com/ShadyKadry/cloud-study). Round-2 idea #7. Reads the roster from shift-rhythm (same site, read-only). v1.1 adds ITIL Foundation (Version 5) from the official syllabus and switching between exams.
 - **fire-tv-rhythm** (2026-12-12): [repo](https://github.com/ShadyKadry/fire-tv-rhythm), APK in its releases. Round-2 idea #8.
