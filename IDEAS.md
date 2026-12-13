@@ -7,6 +7,15 @@ Effort: S = an evening · M = a weekend · L = a week
 **shift-rhythm v1.1–v1.5** is ready for review: [PR #1](https://github.com/ShadyKadry/shift-rhythm/pull/1). It adds the sleep check-in and suggestions, calendar roster import, metronome + repertoire, easing before early shifts, device sync via a secret gist with optional passphrase encryption, unwind time per shift type, a read-only TV link, a shareable free-times message, guided stretching, a monthly hours summary, and a copy-ready chatbot question about your sleep. Merging it deploys it.
 Ideas 1–6 from round 1 were merged into this one app, because all of them depend on the same shift roster.
 
+### Waiting on you
+Everything else is done. These need you (about 20 minutes in total):
+- [ ] Merge [PR #1](https://github.com/ShadyKadry/shift-rhythm/pull/1). Checks pass and it merges cleanly. Merging deploys v1.1–v1.5 to the live site.
+- [ ] Shift Rhythm → Settings → Shift types: fix the start and end times (currently guesses: 06–14, 14–22, 22–06, weekend 12h 07–19 / 19–07).
+- [ ] Sync (optional): create a GitHub token with only the *gist* permission, paste it in Settings → Sync, and set a passphrase. Then try it on a second device. It hasn't been tested against real GitHub yet.
+- [ ] Fire TV (optional): sideload the app via Downloader, following the [fire-tv-rhythm README](https://github.com/ShadyKadry/fire-tv-rhythm#install-on-a-fire-tv). Untested on a real device, so tell me if anything is off.
+- [ ] Cloud Study: set the exam date once you book it.
+- [ ] Roster import: find out how the control-room roster is actually published (.ics link, PDF, Excel, a portal?).
+
 | # | Original idea | Became | Status |
 |---|---------------|--------|--------|
 | 1 | shift-rhythm: sleep plan from the roster | Today + Roster screens | shipped |
@@ -24,6 +33,8 @@ Ideas 1–6 from round 1 were merged into this one app, because all of them depe
 | sleep check-in | One tap each morning: how did you sleep? | health | S | in review | Built in v1.1, with stats per shift type |
 | auto-tune sleep rules | Use check-in data to suggest settings (e.g. longer unwind after Lates) | health | S | in review | Built in v1.2 as suggestions with an Apply button, never automatic |
 | wind-down notifications | Real push reminders without the calendar | health | M | parked | Android PWAs can't schedule local notifications reliably; the calendar export's alarms cover it |
+| host on the home server | Serve the apps from the home server instead of GitHub Pages | optimization | S | rejected | Worse, not better: over plain HTTP the apps can't install or work offline, a new address starts with empty data and loses Cloud Study's roster link, and it only works at home. Pages is free and works anywhere |
+| home-server sync | Replace the gist with a small sync service on the home server | security | M | parked | Real gain is small, because gist sync is already passphrase-encrypted (v1.4). Needs HTTPS for the server (Tailscale Serve) plus Tailscale on the phone and Fire TV. Revisit if you'd rather not create a GitHub token at all |
 
 
 ### Round 2 (2026-12-12), ranked
