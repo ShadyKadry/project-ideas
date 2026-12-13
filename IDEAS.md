@@ -9,11 +9,11 @@ Ideas 1–6 from round 1 were merged into this one app, because all of them depe
 
 ### Waiting on you
 Everything else is done. These need you (about 20 minutes in total):
-- [ ] Shift Rhythm → Settings → Shift types: fix the start and end times (currently guesses: 06–14, 14–22, 22–06, weekend 12h 07–19 / 19–07).
+- [ ] Merge [PR #2](https://github.com/ShadyKadry/shift-rhythm/pull/2) (v1.6: paste the roster spreadsheet, your shift codes, commute per shift), then open the roster link on your phone once.
+- [ ] Confirm the T (home office) and Ts (Springer) hours; both are set to 09–17 for now.
 - [ ] Sync (optional): create a GitHub token with only the *gist* permission, paste it in Settings → Sync, and set a passphrase. Then try it on a second device. It hasn't been tested against real GitHub yet.
 - [ ] Fire TV (optional): sideload the app via Downloader, following the [fire-tv-rhythm README](https://github.com/ShadyKadry/fire-tv-rhythm#install-on-a-fire-tv). Untested on a real device, so tell me if anything is off.
 - [ ] Cloud Study: set the exam date once you book it.
-- [ ] Roster import: find out how the control-room roster is actually published (.ics link, PDF, Excel, a portal?).
 
 | # | Original idea | Became | Status |
 |---|---------------|--------|--------|
@@ -28,7 +28,7 @@ Everything else is done. These need you (about 20 minutes in total):
 | Name | Pitch | Category | Effort | Status | Notes |
 |------|-------|----------|--------|--------|-------|
 | shift-rhythm sync | Share data between phone, tablet and Fire TV via a secret GitHub Gist | optimization | M | shipped | Built in v1.2. Needs your token to test for real |
-| roster import | Read the roster from an .ics file | optimization | S–M | shipped | Built in v1.1. Still unknown: how the Leitstand roster is actually published |
+| roster import | Read the roster from an .ics file, or paste the Excel row | optimization | S–M | shipped | .ics in v1.1. The roster is an Excel row per year, so v1.6 adds pasting that row |
 | sleep check-in | One tap each morning: how did you sleep? | health | S | shipped | Built in v1.1, with stats per shift type |
 | auto-tune sleep rules | Use check-in data to suggest settings (e.g. longer unwind after Lates) | health | S | shipped | Built in v1.2 as suggestions with an Apply button, never automatic |
 | wind-down notifications | Real push reminders without the calendar | health | M | parked | Android PWAs can't schedule local notifications reliably; the calendar export's alarms cover it |
