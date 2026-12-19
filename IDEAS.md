@@ -3,7 +3,9 @@
 Status: `idea` · `picked` · `building` · `shipped` · `parked` · `rejected`
 Effort: S = an evening · M = a weekend · L = a week
 
-## Where things stand (2026-12-13)
+## Where things stand (2026-12-19)
+- **Home v1.3: Daily** (2026-12-19): ten-second mood check-in, 🔥 streak with freezes, goals across the apps, mood grid, “what makes a good day”, and phone reminders sent by the home server around your shift ([server/](https://github.com/ShadyKadry/shadykadry.github.io/tree/main/server)).
+
 - **[Home](https://shadykadry.github.io/)** (new, v1.0) is the front door: today’s shift, alarm and leave time, to-dos, habits, study, reading and people on one page, plus a to-do list that knows your roster. One icon on the phone.
 - **shift-rhythm v1.8.1** is live with your real roster: F/S/Na, T and Ts (home office), LT/NL, U and a 45-minute commute. It syncs between devices through a secret, passphrase-encrypted gist, and your shifts appear in Google Calendar in Berlin time.
 - **Exam Study v1.2** covers ITIL Foundation (Version 5) and the Google Cloud ACE, now with 88 ITIL key-term flashcards.
@@ -11,6 +13,8 @@ Effort: S = an evening · M = a weekend · L = a week
 - **Home server** downloads every app’s synced file every day and keeps it in the nightly versioned backup on the 3.6 TB disk. We decided backups are enough: no server-side sync.
 
 ### Waiting on you
+- [ ] **Daily reminders**: at home, so the server can be reached, Claude deploys `home-reminders` to server1 (prepared on the laptop). Then on the phone: Home → Daily → Reminders → **Remind me on this device** → Allow.
+- [ ] Check in once a day on Home (Daily tab) and let the streak build.
 - [ ] Phone: open [shadykadry.github.io](https://shadykadry.github.io/) in Chrome → menu → Install. Everything shows up at once, because it shares Chrome’s storage with Shift Rhythm.
 - [ ] Laptop: in the Firefox tab, click Import, then OK. In Windows Settings, click "Set default" for Firefox.
 - [ ] Exam Study: Settings → Studying for → ITIL 5 Foundation, then set the exam date once it's booked.
@@ -31,7 +35,7 @@ Each idea is a GitHub issue with the details and a "done when". Ranked by what y
 | 8 | Leave balance | [shift-rhythm#10](https://github.com/ShadyKadry/shift-rhythm/issues/10) | S | Your 2027 leave is already planned in the roster, so this is mainly a check |
 | 9 | ~~Reading log sync + backup~~ **shipped v1.1** | [reading-log#1](https://github.com/ShadyKadry/reading-log/issues/1) | S | Done |
 | 10 | Add books by ISBN | [reading-log#2](https://github.com/ShadyKadry/reading-log/issues/2) | S | Saves typing, nothing more |
-| 11 | Daylio mood vs. shifts | [project-ideas#2](https://github.com/ShadyKadry/project-ideas/issues/2) | S–M | Only meaningful after months of Daylio data |
+| 11 | ✅ Shipped as **Home → Daily** (2026-12-19): own check-in with tags, streak, insights. Next: mood by shift type | [project-ideas#2](https://github.com/ShadyKadry/project-ideas/issues/2) | S–M | Only meaningful after months of Daylio data |
 | 12 | Shift handover notes | [project-ideas#3](https://github.com/ShadyKadry/project-ideas/issues/3) | S | Check your employer's rules first: work details don't belong in a personal app. Lowest priority |
 
 ## Round 1 (2026-12-12)
