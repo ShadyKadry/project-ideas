@@ -4,6 +4,7 @@ Status: `idea` · `picked` · `building` · `shipped` · `parked` · `rejected`
 Effort: S = an evening · M = a weekend · L = a week
 
 ## Where things stand (2026-12-19)
+- **Daily loop in every app** (2026-12-19): Reading Log v1.2 (10 pages a day, freezes, reading timer), Exam Study v1.3 (15 cards a day, study streak), Home v1.4 (all streaks side by side; the reminder says what is still open).
 - **Home v1.3: Daily** (2026-12-19): ten-second mood check-in, 🔥 streak with freezes, goals across the apps, mood grid, “what makes a good day”, and phone reminders sent by the home server around your shift ([server/](https://github.com/ShadyKadry/shadykadry.github.io/tree/main/server)).
 
 - **[Home](https://shadykadry.github.io/)** (new, v1.0) is the front door: today’s shift, alarm and leave time, to-dos, habits, study, reading and people on one page, plus a to-do list that knows your roster. One icon on the phone.
@@ -13,7 +14,7 @@ Effort: S = an evening · M = a weekend · L = a week
 - **Home server** downloads every app’s synced file every day and keeps it in the nightly versioned backup on the 3.6 TB disk. We decided backups are enough: no server-side sync.
 
 ### Waiting on you
-- [ ] **Daily reminders**: at home, so the server can be reached, Claude deploys `home-reminders` to server1 (prepared on the laptop). Then on the phone: Home → Daily → Reminders → **Remind me on this device** → Allow.
+- [ ] **Daily reminders** (server side running since 2026-12-19): on the phone, Home → Daily → Reminders → **Remind me on this device** → Allow.
 - [ ] Check in once a day on Home (Daily tab) and let the streak build.
 - [ ] Phone: open [shadykadry.github.io](https://shadykadry.github.io/) in Chrome → menu → Install. Everything shows up at once, because it shares Chrome’s storage with Shift Rhythm.
 - [ ] Laptop: in the Firefox tab, click Import, then OK. In Windows Settings, click "Set default" for Firefox.
