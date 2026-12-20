@@ -3,7 +3,12 @@
 Status: `idea` · `picked` · `building` · `shipped` · `parked` · `rejected`
 Effort: S = an evening · M = a weekend · L = a week
 
-## Where things stand (2026-12-19)
+## Where things stand (2026-12-20)
+- **[Workout Log](https://shadykadry.github.io/workout-log/) v1.2** (new, 2026-12-20): Strong/Hevy-style logging (set rows with last time's numbers, rest timer, records), imports the workout journal from your notes app (.docx or pasted text) and copies each workout back as text for the same note. Week plan around your shifts, a lighter restart after a break, a quick version, pain-aware swaps, and a nudge for legs and rehab. Export for AI. The journal itself stays on your devices, never in a repo.
+- **Round 3 is done** (2026-12-20): work ledger (Shift Rhythm 1.10), Urlaub balance and off switches for tips (1.9), mock exams from your own questions (Exam Study 1.4), add a book by ISBN (Reading Log 1.3), Daylio import and mood by shift type (Home 1.7). Home 1.6 added “Everything, for AI” and a workout goal on suitable days.
+- Left on purpose: Samsung Health import (needs one of your exports to build against) and shift handover notes (check your employer's rules first).
+
+### Earlier (2026-12-19)
 - **Daily loop in every app** (2026-12-19): Reading Log v1.2 (10 pages a day, freezes, reading timer), Exam Study v1.3 (15 cards a day, study streak), Home v1.4 (all streaks side by side; the reminder says what is still open).
 - **Home v1.3: Daily** (2026-12-19): ten-second mood check-in, 🔥 streak with freezes, goals across the apps, mood grid, “what makes a good day”, and phone reminders sent by the home server around your shift ([server/](https://github.com/ShadyKadry/shadykadry.github.io/tree/main/server)).
 
@@ -14,6 +19,10 @@ Effort: S = an evening · M = a weekend · L = a week
 - **Home server** downloads every app’s synced file every day and keeps it in the nightly versioned backup on the 3.6 TB disk. We decided backups are enough: no server-side sync.
 
 ### Waiting on you
+- [ ] **Workout Log:** on the phone, Workout Log → Settings → Import → pick the journal file from your notes app (or paste it). Then log the next workout in the app.
+- [ ] **Urlaub:** Shift Rhythm → Roster → Urlaub → Change allowance: set your real days per year and what carried over (30 is only a default).
+- [ ] **Overtime (optional):** Roster → Hours → Log what you really worked → contract hours per week.
+- [ ] **Daylio (optional):** in Daylio export a CSV, then Home → Settings → Import from Daylio.
 - [ ] **Daily reminders** (server side running since 2026-12-19): on the phone, Home → Daily → Reminders → **Remind me on this device** → Allow.
 - [ ] Check in once a day on Home (Daily tab) and let the streak build.
 - [ ] Phone: open [shadykadry.github.io](https://shadykadry.github.io/) in Chrome → menu → Install. Everything shows up at once, because it shares Chrome’s storage with Shift Rhythm.
@@ -28,15 +37,15 @@ Each idea is a GitHub issue with the details and a "done when". Ranked by what y
 |---|------|-------|--------|-------------|
 | 1 | ~~Exam Study sync + home-server backup~~ **shipped v1.2** | [cloud-study#2](https://github.com/ShadyKadry/cloud-study/issues/2) | M | Done: syncs through Shift Rhythm’s gist, backed up nightly |
 | 2 | ~~ITIL 5 key-terms flashcards~~ **shipped v1.2** | [cloud-study#3](https://github.com/ShadyKadry/cloud-study/issues/3) | S–M | Done: 88 cards, Leitner boxes on days off, add your own |
-| 3 | Work ledger: actual hours, overtime, Springer call-ins | [shift-rhythm#7](https://github.com/ShadyKadry/shift-rhythm/issues/7) | M | The most useful work feature: nothing tracks overtime or call-ins today, and it makes the payslip check use real hours |
+| 3 | ~~Work ledger: actual hours, overtime, Springer call-ins~~ **shipped Shift Rhythm 1.10** | [shift-rhythm#7](https://github.com/ShadyKadry/shift-rhythm/issues/7) | M | The most useful work feature: nothing tracks overtime or call-ins today, and it makes the payslip check use real hours |
 | 4 | ~~One home page for all apps~~ **shipped as [Home](https://shadykadry.github.io/) v1.0**, with to-dos (your request) | [project-ideas#1](https://github.com/ShadyKadry/project-ideas/issues/1) | M | Done: repo [shadykadry.github.io](https://github.com/ShadyKadry/shadykadry.github.io) |
-| 5 | Caffeine cut-off + light tips | [shift-rhythm#9](https://github.com/ShadyKadry/shift-rhythm/issues/9) | S | Small, and targets your main pain point (falling asleep) |
-| 6 | Mock exam with your own questions | [cloud-study#4](https://github.com/ShadyKadry/cloud-study/issues/4) | M | Worth it closer to the exam date. No official questions (copyright) |
+| 5 | ~~Caffeine cut-off + light tips~~ **already in the planner; 1.9 adds the off switches** | [shift-rhythm#9](https://github.com/ShadyKadry/shift-rhythm/issues/9) | S | Small, and targets your main pain point (falling asleep) |
+| 6 | ~~Mock exam with your own questions~~ **shipped Exam Study 1.4** | [cloud-study#4](https://github.com/ShadyKadry/cloud-study/issues/4) | M | Worth it closer to the exam date. No official questions (copyright) |
 | 7 | Samsung Health sleep import | [shift-rhythm#8](https://github.com/ShadyKadry/shift-rhythm/issues/8) | M | Removes the manual check-in, but it's a file import, not live. Only worth it if you skip check-ins |
-| 8 | Leave balance | [shift-rhythm#10](https://github.com/ShadyKadry/shift-rhythm/issues/10) | S | Your 2027 leave is already planned in the roster, so this is mainly a check |
+| 8 | ~~Leave balance~~ **shipped Shift Rhythm 1.9** | [shift-rhythm#10](https://github.com/ShadyKadry/shift-rhythm/issues/10) | S | Your 2027 leave is already planned in the roster, so this is mainly a check |
 | 9 | ~~Reading log sync + backup~~ **shipped v1.1** | [reading-log#1](https://github.com/ShadyKadry/reading-log/issues/1) | S | Done |
-| 10 | Add books by ISBN | [reading-log#2](https://github.com/ShadyKadry/reading-log/issues/2) | S | Saves typing, nothing more |
-| 11 | ✅ Shipped as **Home → Daily** (2026-12-19): own check-in with tags, streak, insights. Next: mood by shift type | [project-ideas#2](https://github.com/ShadyKadry/project-ideas/issues/2) | S–M | Only meaningful after months of Daylio data |
+| 10 | ~~Add books by ISBN~~ **shipped Reading Log 1.3** (Open Library, free) | [reading-log#2](https://github.com/ShadyKadry/reading-log/issues/2) | S | Saves typing, nothing more |
+| 11 | ✅ Shipped as **Home → Daily** (2026-12-19), plus Daylio import and mood by shift type in Home 1.7 (2026-12-20) | [project-ideas#2](https://github.com/ShadyKadry/project-ideas/issues/2) | S–M | Only meaningful after months of Daylio data |
 | 12 | Shift handover notes | [project-ideas#3](https://github.com/ShadyKadry/project-ideas/issues/3) | S | Check your employer's rules first: work details don't belong in a personal app. Lowest priority |
 
 ## Round 1 (2026-12-12)
