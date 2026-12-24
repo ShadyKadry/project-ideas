@@ -3,7 +3,10 @@
 Status: `idea` · `picked` · `building` · `shipped` · `parked` · `rejected`
 Effort: S = an evening · M = a weekend · L = a week
 
-## Where things stand (2026-12-20)
+## Where things stand (2026-12-24)
+- **Home v1.9** (2026-12-24): fill in missed check-ins for the last 7 days with one tap, and reminders that notice when the streak broke and can still be saved.
+- **Safer sync** (2026-12-23, all five apps): a device that joins sync takes the synced copy first, so it can't overwrite your history.
+- **Round 4 is done** (2026-12-20): weekly review and year in review with a copy-ready AI question (Home 1.8), trainer review (Workout Log 1.3), Spanish and guitar habits (Shift Rhythm 1.11), next week's free time as a notification to yourself.
 - **[Workout Log](https://shadykadry.github.io/workout-log/) v1.2** (new, 2026-12-20): Strong/Hevy-style logging (set rows with last time's numbers, rest timer, records), imports the workout journal from your notes app (.docx or pasted text) and copies each workout back as text for the same note. Week plan around your shifts, a lighter restart after a break, a quick version, pain-aware swaps, and a nudge for legs and rehab. Export for AI. The journal itself stays on your devices, never in a repo.
 - **Round 3 is done** (2026-12-20): work ledger (Shift Rhythm 1.10), Urlaub balance and off switches for tips (1.9), mock exams from your own questions (Exam Study 1.4), add a book by ISBN (Reading Log 1.3), Daylio import and mood by shift type (Home 1.7). Home 1.6 added “Everything, for AI” and a workout goal on suitable days.
 - Left on purpose: Samsung Health import (needs one of your exports to build against) and shift handover notes (check your employer's rules first).
@@ -19,15 +22,8 @@ Effort: S = an evening · M = a weekend · L = a week
 - **Home server** downloads every app’s synced file every day and keeps it in the nightly versioned backup on the 3.6 TB disk. We decided backups are enough: no server-side sync.
 
 ### Waiting on you
-- [ ] **Workout Log:** on the phone, Workout Log → Settings → Import → pick the journal file from your notes app (or paste it). Then log the next workout in the app.
-- [ ] **Urlaub:** Shift Rhythm → Roster → Urlaub → Change allowance: set your real days per year and what carried over (30 is only a default).
-- [ ] **Overtime (optional):** Roster → Hours → Log what you really worked → contract hours per week.
-- [ ] **Daylio (optional):** in Daylio export a CSV, then Home → Settings → Import from Daylio.
-- [ ] **Daily reminders** (server side running since 2026-12-19): on the phone, Home → Daily → Reminders → **Remind me on this device** → Allow.
-- [ ] Check in once a day on Home (Daily tab) and let the streak build.
-- [ ] Phone: open [shadykadry.github.io](https://shadykadry.github.io/) in Chrome → menu → Install. Everything shows up at once, because it shares Chrome’s storage with Shift Rhythm.
-- [ ] Laptop: in the Firefox tab, click Import, then OK. In Windows Settings, click "Set default" for Firefox.
-- [ ] Exam Study: Settings → Studying for → ITIL 5 Foundation, then set the exam date once it's booked.
+- [ ] **Laptop:** connect Firefox to sync: Shift Rhythm → Settings → Sync, with your token and the same passphrase as on the phone. Then open each app once.
+- [ ] **Exam Study:** open it once on the phone so it joins the sync, and set the exam date once it's booked.
 - [ ] Fire TV (optional): sideload the app via Downloader, following the [fire-tv-rhythm README](https://github.com/ShadyKadry/fire-tv-rhythm#install-on-a-fire-tv).
 
 ## Next up: round 3 (2026-12-13), ranked
