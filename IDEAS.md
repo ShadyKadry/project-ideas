@@ -3,7 +3,11 @@
 Status: `idea` · `picked` · `building` · `shipped` · `parked` · `rejected`
 Effort: S = an evening · M = a weekend · L = a week
 
-## Where things stand (2026-12-24)
+## Where things stand (2026-12-30)
+- **Live versions:** Home 1.10.1, Shift Rhythm 1.13.1, Workout Log 1.4.1, Reading Log 1.4.1, Exam Study 1.5.1.
+- **Two devices, nothing lost** (all five apps): if you change things on the phone and the laptop at the same time, sync now combines both instead of keeping only the newest copy.
+- **Passphrase and token** (Shift Rhythm → Settings → Sync): show or copy your passphrase, change it for every app at once, and replace an expired GitHub token safely. Every app warns you when sync stops working.
+- **Easier to read and tap** (all five apps): stronger colours in the light theme, bigger buttons on the phone, and a warning if the browser is out of storage.
 - **Home v1.9** (2026-12-24): fill in missed check-ins for the last 7 days with one tap, and reminders that notice when the streak broke and can still be saved.
 - **Safer sync** (2026-12-23, all five apps): a device that joins sync takes the synced copy first, so it can't overwrite your history.
 - **Round 4 is done** (2026-12-20): weekly review and year in review with a copy-ready AI question (Home 1.8), trainer review (Workout Log 1.3), Spanish and guitar habits (Shift Rhythm 1.11), next week's free time as a notification to yourself.
@@ -22,6 +26,7 @@ Effort: S = an evening · M = a weekend · L = a week
 - **Home server** downloads every app’s synced file every day and keeps it in the nightly versioned backup on the 3.6 TB disk. We decided backups are enough: no server-side sync.
 
 ### Waiting on you
+- [ ] **Passphrase:** Shift Rhythm → Settings → Sync → Show my passphrase, then save it in a password manager. Without it, the synced data and the backups can't be opened.
 - [ ] **Laptop:** connect Firefox to sync: Shift Rhythm → Settings → Sync, with your token and the same passphrase as on the phone. Then open each app once.
 - [ ] **Exam Study:** open it once on the phone so it joins the sync, and set the exam date once it's booked.
 - [ ] Fire TV (optional): sideload the app via Downloader, following the [fire-tv-rhythm README](https://github.com/ShadyKadry/fire-tv-rhythm#install-on-a-fire-tv).
