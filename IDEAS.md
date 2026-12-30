@@ -4,7 +4,8 @@ Status: `idea` · `picked` · `building` · `shipped` · `parked` · `rejected`
 Effort: S = an evening · M = a weekend · L = a week
 
 ## Where things stand (2026-12-30)
-- **Live versions:** Home 1.10.1, Shift Rhythm 1.13.1, Workout Log 1.4.1, Reading Log 1.4.1, Exam Study 1.5.1.
+- **Live versions:** Home 1.11.0, Shift Rhythm 1.14.0, Workout Log 1.5.0, Reading Log 1.5.0, Exam Study 1.6.0.
+- **Opens at once, updates itself** (all five apps): the apps start from the files on the device, so a weak signal no longer holds them up. New versions download in the background.
 - **Two devices, nothing lost** (all five apps): if you change things on the phone and the laptop at the same time, sync now combines both instead of keeping only the newest copy.
 - **Passphrase and token** (Shift Rhythm → Settings → Sync): show or copy your passphrase, change it for every app at once, and replace an expired GitHub token safely. Every app warns you when sync stops working.
 - **Easier to read and tap** (all five apps): stronger colours in the light theme, bigger buttons on the phone, and a warning if the browser is out of storage.
